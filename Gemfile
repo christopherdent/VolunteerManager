@@ -5,7 +5,7 @@ ruby "~> 3.2.2"
 gem 'sassc-rails'
 gem 'rails', '~> 7.0.8'
 gem 'pg', '>= 1.5'
-gem 'puma', '~> 6.0'
+gem 'puma', '~> 7.2.5'
 gem 'bcrypt', '~> 3.1.7'
 gem 'dotenv-rails'
 gem 'bootsnap', '>= 1.4.2', require: false
